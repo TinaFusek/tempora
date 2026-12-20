@@ -10,7 +10,10 @@ date-bound legal questions better than a plain RAG that sees all versions at onc
 
 A private learning project. It describes what the law text says; it is not legal advice.
 
-![TEMPORA: the question and answer, the time web of the provisions used, and the path of the answer](docs/images/app.png)
+![TEMPORA answering "Was a change to § 3 ods. 2 already announced on 23 Nov 2026?": yes, amendment 262/2026 adds platform workers from 2 Dec 2026, not yet in force on the date asked. The time web shows the current wording and the coming one; the path panel shows the plan, the knowledge horizon, the graph query, the answer and the checks](docs/images/app.png)
+
+*A question about a change that was announced but not yet in force on the date asked: the kind of answer a
+RAG over all versions at once cannot give.*
 
 ---
 
@@ -180,10 +183,10 @@ Each run is saved as a CSV with the plan, retrieved provisions, answer, score an
 - **checker**: no citation, amendment or date outside the graph
 - **noise**: retrieved provisions the answer never cited (strict citation form only)
 
-![The metric that lied: the first noise metric counted provisions mentioned in a refusal as cited, so a trap answer looked like perfect use of its sources](docs/images/noise-metric.png)
+![My best score was an illusion: noise was 52% under the old metric and 85% when the same run was re-scored, because the kebab trap answer named § 91, § 141 and § 143 only to reject them, and the old metric counted every mention as a citation](docs/images/noise-metric.png)
 
-*Why "strict citation form only": the first version of the noise metric counted a provision named in a refusal
-("these provisions are about breaks, not baking") as cited.*
+*Why "strict citation form only": the first noise metric counted a provision the answer named only to reject it
+as cited. Re-scoring the same run moved noise from 52 % to 85 % (numbers from the 12-question set of 12 Dec 2026).*
 
 Latest results (20 Dec 2026, two full runs, `claude-sonnet-5-5`):
 
