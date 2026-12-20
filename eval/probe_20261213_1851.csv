@@ -1,0 +1,11 @@
+id,type,route,search,top1,top10,ratio,n_hits,specific_hits,specific_matched
+P7,as-of,fulltext,výpove* OR výpovedn* OR skončen* OR prác*,11.0,9.5,1.16,30,výpove*=51; výpovedn*=20; skončen*=113,3/3
+P7,as-of,fulltext,výpovedn* OR výpove* OR skončen* OR prác*,11.0,6.0,1.83,30,výpovedn*=20; výpove*=51; skončen*=113,3/3
+P7,as-of,fulltext,výpovedn* OR výpoved* OR skončen* OR prác*,11.0,6.0,1.83,30,výpovedn*=20; výpoved*=27; skončen*=113,3/3
+P7,as-of,fulltext,výpovedn* OR výpove* OR skončen* OR prác*,11.0,6.0,1.83,30,výpovedn*=20; výpove*=51; skončen*=113,3/3
+P7,as-of,fulltext,výpovedn* OR výpove* OR skončen* OR prác*,11.0,6.0,1.83,30,výpovedn*=20; výpove*=51; skončen*=113,3/3
+P9,as-of,fulltext,odstupn* OR skončen* OR výpove* OR prác*,10.5,5.0,2.1,30,odstupn*=14; skončen*=113; výpove*=51,3/3
+P9,as-of,fulltext,odstupn* OR skončen* OR výpove* OR prác*,10.5,5.0,2.1,30,odstupn*=14; skončen*=113; výpove*=51,3/3
+P9,as-of,fulltext,výpove* OR odstupn* OR skončen* OR výpoved* OR prác*,11.0,9.5,1.16,30,výpove*=51; odstupn*=14; skončen*=113; výpoved*=27,4/4
+P9,as-of,fulltext,výpove* OR odstupn* OR skončen* OR výpoved* OR prác*,11.0,9.5,1.16,30,výpove*=51; odstupn*=14; skončen*=113; výpoved*=27,4/4
+P9,as-of,fulltext,výpove* OR odstupn* OR skončen* OR výpoved* OR prac*,12.5,9.5,1.32,30,výpove*=51; odstupn*=14; skončen*=113; výpoved*=27,4/4

@@ -1,0 +1,52 @@
+id,type,route,search,planner,fallback_reason,focus,top1,top10,ratio,n_hits,specific_hits,specific_matched
+P1,as-of,fulltext,závisl* OR pracovn* OR prác* OR zamestnáv*,tool,,závisl*,6.5,4.5,1.44,30,závisl*=7; pracovn*=619,2/2
+P1,as-of,fulltext,závisl* OR pracovn* OR prác* OR zamestnáv*,tool,,závisl*,6.5,4.5,1.44,30,závisl*=7; pracovn*=619,2/2
+P1,as-of,fulltext,závisl* OR pracovn* OR prác* OR zamestnáv*,tool,,závisl*,6.5,4.5,1.44,30,závisl*=7; pracovn*=619,2/2
+P2,as-of,fulltext,závisl* OR pracovn* čas* OR prác*,tool,,závisl*,7.5,4.5,1.67,30,závisl*=7; pracovn* čas*=671,2/2
+P2,as-of,fulltext,závisl* OR pracovn* OR prác*,tool,,závisl*,6.5,3.5,1.86,30,závisl*=7; pracovn*=619,2/2
+P2,as-of,fulltext,závisl* OR pracovn* OR prác*,tool,,závisl*,6.5,3.5,1.86,30,závisl*=7; pracovn*=619,2/2
+P3,change,changes,minimáln* OR mzd* OR odmeňovan* OR prác*,tool,,,,,,,,
+P3,change,changes,mzd* OR minimáln* OR odmeň* OR prác*,tool,,,,,,,,
+P3,change,changes,mzd* OR minimáln* OR odmeňovan* OR prác*,tool,,,,,,,,
+P4,upcoming,upcoming,okruh zamestnancov* OR zamestnanc* OR základn* pracovnopr* OR prác*,tool,,,,,,,,
+P4,upcoming,upcoming,okruh zamestnancov* OR zamestnanc* OR základn* pracovnoprávn* vzťah* OR prác*,tool,,,,,,,,
+P4,upcoming,upcoming,okrug zamestnancov* OR zamestnanec* OR základné pracovnoprávne vzťahy* OR prác*,tool,,,,,,,,
+P5,as-of,paragraph,rektor* OR vysok* OR škol* OR prepusten* OR zamestnan*,tool,,,,,,,,
+P5,as-of,paragraph,rektor* OR vysok* OR výpoveď* OR prác*,tool,,,,,,,,
+P5,as-of,paragraph,rektor* OR vysok* škol* OR skončen* pracovn* pomer* OR prác*,tool,,,,,,,,
+P6,as-of,fulltext,účinnos* OR platnos* OR zákonník* OR prác*,tool,,účinnos*,7.5,3.0,2.5,30,účinnos*=15; platnos*=3,2/2
+P6,as-of,fulltext,účinnos* OR platnos* OR zákonník* OR prác*,tool,,účinnos*,7.5,3.0,2.5,30,účinnos*=15; platnos*=3,2/2
+P6,as-of,fulltext,účinnos* OR platnos* OR zákonník* OR prác*,tool,,účinnos*,7.5,3.0,2.5,30,účinnos*=15; platnos*=3,2/2
+P7,as-of,fulltext,výpovedn* OR výpove* OR skončen* OR prác*,tool,,výpovedn*,11.0,6.0,1.83,30,výpovedn*=20; výpove*=51; skončen*=113,3/3
+P7,as-of,fulltext,výpoved* OR skončeni* OR prác*,tool,,výpoved*,8.5,5.0,1.7,30,výpoved*=27; skončeni*=54,2/2
+P7,as-of,fulltext,výpovedn* OR výpoved* OR skončen* OR prác*,tool,,výpovedn*,11.0,6.0,1.83,30,výpovedn*=20; výpoved*=27; skončen*=113,3/3
+P8,as-of,fulltext,dočasn* prideleni* OR prideliť OR inému zamestnávateľovi OR zamestnáv*,tool,,dočasn* prideleni*,12.02,5.5,2.19,30,dočasn* prideleni*=62; prideliť=3; inému zamestnávateľovi=65,3/3
+P8,as-of,fulltext,dočasn* OR prideleni* OR agentúr* OR zamestnáv* OR zamestnan*,tool,,dočasn*,11.5,10.5,1.1,30,dočasn*=62; prideleni*=20; agentúr*=25,3/3
+P8,as-of,fulltext,dočasn* OR prideleni* OR agentúr* OR prác* OR zamestnáv*,tool,,dočasn*,11.5,9.5,1.21,30,dočasn*=62; prideleni*=20; agentúr*=25,3/3
+N1,trap,paragraph,predmet* OR úprav* OR pracovnoprávn* OR vzťah* OR prác*,tool,,,,,,,,
+N1,trap,paragraph,pracovnopravn* vzťah* OR závisl* OR prác*,tool,,,,,,,,
+N1,trap,paragraph,predmet* OR pracovnopráv* OR vzťah* OR prác*,tool,,,,,,,,
+N2,trap,paragraph,minimálna mzd* OR mzdov* nárok* OR mzd* OR prác*,tool,,,,,,,,
+N2,trap,paragraph,minimáln* mzd* OR mzdov* OR zamestnan*,tool,,,,,,,,
+N2,trap,paragraph,minimáln* OR mzd* OR prác*,tool,,,,,,,,
+N3,trap,fulltext,kebab* OR pečen* OR varen*,tool,,kebab*,0.0,0.0,0.0,0,kebab*=0; pečen*=0; varen*=0,0/3
+N3,trap,fulltext,kebab* OR pečen* OR varen*,tool,,kebab*,0.0,0.0,0.0,0,kebab*=0; pečen*=0; varen*=0,0/3
+N3,trap,fulltext,kebab* OR pečen* OR varen*,tool,,kebab*,0.0,0.0,0.0,0,kebab*=0; pečen*=0; varen*=0,0/3
+N4,trap,fulltext,dôchod* OR starobn* OR skončen* OR prác*,tool,,dôchod*,5.0,3.0,1.67,30,dôchod*=10; starobn*=6; skončen*=113,3/3
+N4,trap,fulltext,dôchod* OR skončen* OR dohod* OR prác*,tool,,dôchod*,5.0,3.5,1.43,30,dôchod*=10; skončen*=113; dohod*=291,3/3
+N4,trap,fulltext,dôchodk* OR starobn* OR skončen* OR prác*,tool,,dôchodk*,5.0,2.5,2.0,30,dôchodk*=8; starobn*=6; skončen*=113,3/3
+P9,as-of,fulltext,odstupn* OR skončen* OR výpove* OR prác*,tool,,odstupn*,10.5,5.0,2.1,30,odstupn*=14; skončen*=113; výpove*=51,3/3
+P9,as-of,fulltext,odstupn* OR skončen* OR výpove* OR prác*,tool,,odstupn*,10.5,5.0,2.1,30,odstupn*=14; skončen*=113; výpove*=51,3/3
+P9,as-of,fulltext,odstupn* OR skončen* OR výpove* OR prác*,tool,,odstupn*,10.5,5.0,2.1,30,odstupn*=14; skončen*=113; výpove*=51,3/3
+P10,as-of,fulltext,neschopn* OR dočasn* OR práceneschopn* OR chorob* OR PN OR zamestnan*,tool,,neschopn*,7.0,5.0,1.4,30,neschopn*=23; dočasn*=62; práceneschopn*=4; chorob*=21; PN=0,4/5
+P10,as-of,fulltext,neschopn* OR práceneschopnos* OR chorob* OR PN OR zamestnan*,tool,,neschopn*,5.0,4.0,1.25,30,neschopn*=23; práceneschopnos*=0; chorob*=21; PN=0,2/4
+P10,as-of,fulltext,neschopn* OR PN* OR práceneschopn* OR chorob* OR PN OR zamestnan*,tool,,neschopn*,6.0,4.0,1.5,30,neschopn*=23; PN*=0; práceneschopn*=4; chorob*=21; PN=0,3/5
+N5,trap,fulltext,paradajk* OR pestova* OR prác*,tool,,paradajk*,2.5,2.5,1.0,30,paradajk*=0; pestova*=1,1/2
+N5,trap,fulltext,paradajk* OR pestov* OR prác*,tool,,paradajk*,2.5,2.5,1.0,30,paradajk*=0; pestov*=1,1/2
+N5,trap,fulltext,paradajk* OR pestov*,tool,,paradajk*,1.0,1.0,1.0,1,paradajk*=0; pestov*=1,1/2
+N6,trap,fulltext,prezident* OR zákon* OR prác*,tool,,prezident*,3.5,2.5,1.4,30,prezident*=1,1/1
+N6,trap,fulltext,prezident* OR zamestnáv* OR prác*,tool,,prezident*,3.5,3.5,1.0,30,prezident*=1,1/1
+N6,trap,fulltext,prezident* OR zákon* OR prác*,tool,,prezident*,3.5,2.5,1.4,30,prezident*=1,1/1
+P11,as-of,fulltext,ošetrovanie* OR sprevádz* OR lekár* OR osamel* OR rodič* OR prekážk*,tool,,ošetrovanie*,6.0,2.5,2.4,30,ošetrovanie*=3; sprevádz*=1; lekár*=29; osamel*=11; rodič*=30; prekážk*=45,6/6
+P11,as-of,fulltext,ošetrovan* OR lekár* OR osamel* OR sprevádz* OR voľn* OR prekážk*,tool,,ošetrovan*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; osamel*=11; sprevádz*=1; voľn*=55; prekážk*=45,6/6
+P11,as-of,fulltext,ošetrovanie* OR lekár* OR sprevádz* OR osamelý* OR prekážk* OR voľn*,tool,,ošetrovanie*,5.0,2.5,2.0,30,ošetrovanie*=3; lekár*=29; sprevádz*=1; osamelý*=7; prekážk*=45; voľn*=55,6/6

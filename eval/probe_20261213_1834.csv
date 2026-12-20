@@ -1,0 +1,7 @@
+id,type,route,search,top1,top10,ratio,n_hits,specific_hits,specific_matched
+P9,as-of,fulltext,odstupn* OR skončen* OR výpoveď* OR prác*,10.5,5.0,2.1,30,odstupn*=14; skončen*=113; výpoveď*=43,3/3
+P9,as-of,fulltext,výpoveď* OR odstupn* OR skončen* OR výpoved* OR prác*,10.5,7.5,1.4,30,výpoveď*=43; odstupn*=14; skončen*=113; výpoved*=27,4/4
+P9,as-of,fulltext,odstupné* OR skončen* OR výpoveď* OR prac*,10.5,5.0,2.1,30,odstupné*=12; skončen*=113; výpoveď*=43,3/3
+P10,as-of,fulltext,neschopn* OR PN* OR práceneschopn* OR chorob* OR PN OR zamestnan*,6.0,4.0,1.5,30,neschopn*=23; PN*=0; práceneschopn*=4; chorob*=21; PN=0,3/5
+P10,as-of,fulltext,neschopn* OR práceneschopn* OR chorob* OR ošetrovn* OR PN* OR prekážk* OR zamestnan*,6.0,4.0,1.5,30,neschopn*=23; práceneschopn*=4; chorob*=21; ošetrovn*=0; PN*=0; prekážk*=45,4/6
+P10,as-of,fulltext,neschopn* OR PN* OR práceneschopn* OR chorob* OR PN OR zamestnan*,6.0,4.0,1.5,30,neschopn*=23; PN*=0; práceneschopn*=4; chorob*=21; PN=0,3/5

@@ -1,0 +1,11 @@
+id,type,route,search,top1,top10,ratio,n_hits,specific_hits,specific_matched
+P11,as-of,fulltext,ošetrovan* OR lekár* OR osamel* OR sprevádz* OR voľn* OR prekážk*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; osamel*=11; sprevádz*=1; voľn*=55; prekážk*=45,6/6
+P11,as-of,fulltext,ošetrova* OR lekár* OR osamel* OR doprovod* OR prekážk* OR zamestnan*,6.0,3.5,1.71,30,ošetrova*=8; lekár*=29; osamel*=11; doprovod*=0; prekážk*=45,4/5
+P11,as-of,fulltext,ošetrovan* OR lekár* OR osamel* OR sprevádz* OR voľn* OR prekážk*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; osamel*=11; sprevádz*=1; voľn*=55; prekážk*=45,6/6
+P11,as-of,fulltext,ošetrovan* OR lekár* OR sprevádz* OR osamel* OR voľn* OR prekážk*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; sprevádz*=1; osamel*=11; voľn*=55; prekážk*=45,6/6
+P11,as-of,fulltext,ošetrovan* OR lekár* OR osamel* OR sprevádz* OR voľn* OR prekážk*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; osamel*=11; sprevádz*=1; voľn*=55; prekážk*=45,6/6
+P11,as-of,fulltext,ošetrovan* OR lekár* OR osamelý* OR prekážk* OR rodič*,6.0,3.0,2.0,30,ošetrovan*=8; lekár*=29; osamelý*=7; prekážk*=45; rodič*=30,5/5
+P11,as-of,fulltext,ošetrovan* OR lekár* OR osamelý* OR prekážk* OR rodič*,6.0,3.0,2.0,30,ošetrovan*=8; lekár*=29; osamelý*=7; prekážk*=45; rodič*=30,5/5
+P11,as-of,fulltext,ošetrovan* OR lekár* OR osamel* OR sprevádz* OR voľn* OR prác*,6.0,4.0,1.5,30,ošetrovan*=8; lekár*=29; osamel*=11; sprevádz*=1; voľn*=55,5/5
+P11,as-of,fulltext,ošetrovan* OR lekár* OR sprevádz* OR osamel* OR voľn* OR prekážk*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; sprevádz*=1; osamel*=11; voľn*=55; prekážk*=45,6/6
+P11,as-of,fulltext,ošetrovan* OR lekár* OR sprevádzan* OR osamel* OR voľn* OR prekážk*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; sprevádzan*=1; osamel*=11; voľn*=55; prekážk*=45,6/6

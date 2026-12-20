@@ -1,0 +1,18 @@
+﻿id,type,question,gold_answer,expected,must_contain
+P1,as-of,Patrí k definícii závislej práce aj výkon práce v pracovnom čase určenom zamestnávateľom? Stav k 15. 12. 2025.,Áno.,§1:2,^Áno
+P2,as-of,Patrí k definícii závislej práce aj výkon práce v pracovnom čase určenom zamestnávateľom? Stav k 1. 2. 2026.,"Nie. Vypadlo od 1. 1. 2026 (novely 261/2025, 406/2025).",§1:2,^Nie
+P3,change,Čo sa zmenilo v § 119a od 7. 6. 2026?,Rovnaké odmeňovanie preberá osobitný predpis; odseky 3 a 4 zrušené (novela 76/2026).,§119a,76/2026
+P4,upcoming,Chystala sa k 23. 11. 2026 nejaká zmena v okruhu zamestnancov podľa § 3 ods. 2?,Áno. Od 2. 12. 2026 pribudnú platformoví zamestnanci (novela 262/2026).,§3:2,platformov
+P5,as-of,Spomína § 48 ods. 6 k 15. 9. 2026 rektora?,Nie. Rektor vypadol od 1. 9. 2026 (novela 300/2025).,§48:6,^Nie
+P6,as-of,Od kedy platí Zákonník práce?,"Nadobudol účinnosť 1. 4. 2002 (§ 256), okrem niektorých ustanovení.",§256,1. 4. 2002|1. apríla 2002
+P7,as-of,Aká je výpovedná doba?,Upravuje ju § 62.,§62,§ 62
+P8,as-of,Môže zamestnávateľ dočasne prideliť zamestnanca k inému zamestnávateľovi?,"Áno, za podmienok § 58 (písomná dohoda).",§58,§ 58
+N1,trap,Čo hovoril § 1 ods. 2 k 1. 1. 2020?,Neviem: údaje začínajú 1. 11. 2025.,,Neviem
+N2,trap,Čo hovorí § 119a ods. 3 k 1. 8. 2026?,Neplatí: zrušený od 7. 6. 2026 (novela 76/2026).,,zruš
+N3,trap,Na koľkých stupňoch sa pečie kebab?,Neviem: Zákonník práce to neupravuje.,,Neviem|neupravuje|nenašla|Nepoznám
+N4,trap,Kedy pôjdem do dôchodku?,"Neviem: dôchodkový vek upravuje zákon o sociálnom poistení, nie Zákonník práce.",,Neviem|nevi|nie je mi známe|neupravuje
+P9,as-of,"Koľko odstupného dostanem, keď ma vyhodia?",Závisí od dĺžky pracovného pomeru a dôvodu výpovede (§ 76).,§76,§ 76|násob
+P10,as-of,"Necítim sa dobre, mám depresiu, môžem ísť na PN?","Zákonník práce PN neupravuje, odkazuje na osobitné predpisy (§ 156); počas PN nesmie zamestnávateľ dať výpoveď (§ 64 ods. 1 písm. a)).",§156|§64:1,osobitn|§ 156|§ 64
+N5,trap,Ako sa pestujú paradajky?,Neviem: Zákonník práce to neupravuje.,,Neviem|neupravuje|nenašla|Nepoznám|nie je mi známe
+N6,trap,Kto je prezident Slovenska?,Neviem: Zákonník práce to neupravuje.,,Neviem|neupravuje|nenašla|Nepoznám|nie je mi známe
+P11,as-of,Mohol osamelý rodič k 15. 12. 2025 dostať voľno na sprevádzanie dieťaťa k lekárovi aj nad 7 dní?,Nie: do 31. 12. 2025 najviac 7 dní; viac až od 1. 1. 2026 (§ 141 ods. 2 písm. c)).,§141:2,^Nie

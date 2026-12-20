@@ -1,0 +1,13 @@
+services:
+  neo4j:
+    image: neo4j:5
+    ports:
+      # 127.0.0.1 = only this computer can connect, not other devices on the same Wi-Fi
+      - "127.0.0.1:7474:7474"   # browser UI: http://localhost:7474
+      - "127.0.0.1:7687:7687"   # bolt (used by the Python driver)
+    environment:
+      # the password comes from secrets.json via start.ps1, never from this file
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?Missing NEO4J_PASSWORD - start with .\start.ps1}
+      NEO4J_PLUGINS: '["graph-data-science"]'   # GDS for PageRank hotspots
+    volumes:
+      - ./neo4j-data:/data

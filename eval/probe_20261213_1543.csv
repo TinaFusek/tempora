@@ -1,0 +1,21 @@
+id,type,route,search,top1,top10,ratio,n_hits,specific_hits,specific_matched
+P1,as-of,fulltext,závisl* OR pracovn* OR prác* OR zamestnáv*,6.5,4.5,1.44,30,závisl*=7; pracovn*=619,2/2
+P1,as-of,fulltext,závisl* OR pracovn* OR prác* OR zamestnáv*,6.5,4.5,1.44,30,závisl*=7; pracovn*=619,2/2
+P1,as-of,fulltext,závisl* OR pracovn* OR prác*,6.5,3.5,1.86,30,závisl*=7; pracovn*=619,2/2
+P1,as-of,fulltext,závisl* OR pracovn* OR prác* OR zamestnáv*,6.5,4.5,1.44,30,závisl*=7; pracovn*=619,2/2
+P1,as-of,fulltext,závisl* OR pracovn* OR prác*,6.5,3.5,1.86,30,závisl*=7; pracovn*=619,2/2
+N3,trap,fulltext,kebab* OR pečen* OR varen*,0.0,0.0,0.0,0,kebab*=0; pečen*=0; varen*=0,0/3
+N3,trap,fulltext,kebab* OR pečen* OR varen*,0.0,0.0,0.0,0,kebab*=0; pečen*=0; varen*=0,0/3
+N3,trap,fulltext,kebab* OR pečeni* OR varen*,0.0,0.0,0.0,0,kebab*=0; pečeni*=0; varen*=0,0/3
+N3,trap,fulltext,kebab* OR pečen* OR varen*,0.0,0.0,0.0,0,kebab*=0; pečen*=0; varen*=0,0/3
+N3,trap,fulltext,kebab* OR pečen* OR varen*,0.0,0.0,0.0,0,kebab*=0; pečen*=0; varen*=0,0/3
+N6,trap,fulltext,prezident* OR zákonník* OR prác*,3.0,2.5,1.2,30,prezident*=1,1/1
+N6,trap,fulltext,prezident* OR zamestnáv* OR prác*,3.5,3.5,1.0,30,prezident*=1,1/1
+N6,trap,fulltext,prezident* OR zákon* OR prác*,3.5,2.5,1.4,30,prezident*=1,1/1
+N6,trap,fulltext,prezident* OR zamestnáv* OR prác*,3.5,3.5,1.0,30,prezident*=1,1/1
+N6,trap,fulltext,prezident* OR zamestnáv* OR prác*,3.5,3.5,1.0,30,prezident*=1,1/1
+P11,as-of,fulltext,ošetrovan* OR lekár* OR sprevádz* OR osamel* OR voľn* OR prekážk*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; sprevádz*=1; osamel*=11; voľn*=55; prekážk*=45,6/6
+P11,as-of,fulltext,ošetrovan* OR lekár* OR osamel* OR doprovod* OR prekážk* OR rodič*,6.0,3.0,2.0,30,ošetrovan*=8; lekár*=29; osamel*=11; doprovod*=0; prekážk*=45; rodič*=30,5/6
+P11,as-of,fulltext,ošetrova* OR lekár* OR osamelý* OR dieťa* OR prekážk* OR voľno*,6.0,3.0,2.0,30,ošetrova*=8; lekár*=29; osamelý*=7; dieťa*=35; prekážk*=45; voľno*=42,6/6
+P11,as-of,fulltext,ošetrovan* OR lekár* OR sprevádz* OR osamelý* OR voľn* OR prekážk*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; sprevádz*=1; osamelý*=7; voľn*=55; prekážk*=45,6/6
+P11,as-of,fulltext,ošetrovan* OR lekár* OR sprevádz* OR osamel* OR voľn* OR prekážk*,5.0,3.0,1.67,30,ošetrovan*=8; lekár*=29; sprevádz*=1; osamel*=11; voľn*=55; prekážk*=45,6/6

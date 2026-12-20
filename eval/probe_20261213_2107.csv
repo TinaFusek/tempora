@@ -1,0 +1,11 @@
+id,type,route,search,top1,top10,ratio,n_hits,specific_hits,specific_matched
+P7,as-of,fulltext,výpove* OR doba*,8.5,7.5,1.13,30,výpove*=51; doba*=34,2/2
+P7,as-of,fulltext,výpove* OR doba*,8.5,7.5,1.13,30,výpove*=51; doba*=34,2/2
+P7,as-of,fulltext,výpove* OR doba*,8.5,7.5,1.13,30,výpove*=51; doba*=34,2/2
+P7,as-of,fulltext,výpove* OR doba*,8.5,7.5,1.13,30,výpove*=51; doba*=34,2/2
+P7,as-of,fulltext,výpove* OR doba*,8.5,7.5,1.13,30,výpove*=51; doba*=34,2/2
+P11,as-of,fulltext,mohol* OR osamel* OR rodič* OR 2025* OR dosta*,3.0,2.0,1.5,30,mohol*=6; osamel*=11; rodič*=30; 2025*=0; dosta*=6,4/5
+P11,as-of,fulltext,mohol* OR osamel* OR rodič* OR 2025* OR dosta*,3.0,2.0,1.5,30,mohol*=6; osamel*=11; rodič*=30; 2025*=0; dosta*=6,4/5
+P11,as-of,fulltext,mohol* OR osamel* OR rodič* OR 2025* OR dosta*,3.0,2.0,1.5,30,mohol*=6; osamel*=11; rodič*=30; 2025*=0; dosta*=6,4/5
+P11,as-of,fulltext,mohol* OR osamel* OR rodič* OR 2025* OR dosta*,3.0,2.0,1.5,30,mohol*=6; osamel*=11; rodič*=30; 2025*=0; dosta*=6,4/5
+P11,as-of,fulltext,mohol* OR osamel* OR rodič* OR 2025* OR dosta*,3.0,2.0,1.5,30,mohol*=6; osamel*=11; rodič*=30; 2025*=0; dosta*=6,4/5

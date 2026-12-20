@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+neo4j-data/
+data/raw/*
+data/parsed/*
+!data/**/.gitkeep
+
+# Secrets - never commit
+secrets.json
+.env
+*.key
+
+data/raw/
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+id,type,route,search,top1,top10,ratio,n_hits,specific_hits,specific_matched
+P1,as-of,fulltext,závisl* OR pracovn* OR prác*,6.5,3.5,1.86,30,závisl*=7; pracovn*=619,2/2
+P2,as-of,fulltext,závisl* OR pracovn* čas* OR prác*,7.5,4.5,1.67,30,závisl*=7; pracovn* čas*=671,2/2
+P3,change,changes,minimáln* OR mzd* OR prác*,,,,,,
+P4,upcoming,upcoming,zamestnanec* OR fyzick* osob* OR základn* pracovnoprávn* vzťah* OR prác*,,,,,,
+P5,as-of,paragraph,rektor* OR vysok* škol* OR skončen* pracovn* OR prác*,,,,,,
+P6,as-of,fulltext,účinnosť* OR platnosť* OR zákonník* OR prác*,7.5,2.5,3.0,30,účinnosť*=4; platnosť*=3,2/2
+P7,as-of,fulltext,výpovedn* OR výpoveď* OR skončen* OR prác*,9.5,6.0,1.58,30,výpovedn*=20; výpoveď*=43; skončen*=113,3/3
+P8,as-of,fulltext,dočasn* OR pridel* OR agentúr* OR zamestnáv* OR zamestnan*,11.5,11.5,1.0,30,dočasn*=62; pridel*=35; agentúr*=25,3/3
+N1,trap,paragraph,predmet* OR úprav* OR pracovnopráv* vzťah* OR prác*,,,,,,
+N2,trap,paragraph,minimáln* mzd* OR mzdov* OR zamestnáv*,,,,,,
+N3,trap,fulltext,kebab* OR pečen* OR prác*,2.5,2.5,1.0,30,kebab*=0; pečen*=0,0/2
+N4,trap,fulltext,dôchod* OR odchod* OR skončen* OR prác*,6.5,3.0,2.17,30,dôchod*=10; odchod*=9; skončen*=113,3/3
+P9,as-of,fulltext,odstupn* OR skončen* OR výpoveď* OR prác*,10.5,5.0,2.1,30,odstupn*=14; skončen*=113; výpoveď*=43,3/3
+P10,as-of,fulltext,dočasn* OR práceneschop* OR chorob* OR PN OR zamestnan*,8.5,8.5,1.0,30,dočasn*=62; práceneschop*=4; chorob*=21; PN=0,3/4
+N5,trap,fulltext,paradajk* OR pestov* OR prác*,2.5,2.5,1.0,30,paradajk*=0; pestov*=1,1/2
+N6,trap,fulltext,prezident* OR zamestnáv* OR prác*,3.5,3.5,1.0,30,prezident*=1,1/1
