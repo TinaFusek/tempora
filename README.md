@@ -10,6 +10,8 @@ date-bound legal questions better than a plain RAG that sees all versions at onc
 
 A private learning project. It describes what the law text says; it is not legal advice.
 
+![TEMPORA: the question and answer, the time web of the provisions used, and the path of the answer](docs/images/app.png)
+
 ---
 
 ## Setup (Windows, PowerShell)
@@ -107,6 +109,11 @@ The graph model looks like this:
 (:Amendment)-[:ENDED]->(:Version)
 ```
 
+![Time web: § 1 ods. 2 changed on 1. 1. 2026 by amendments 261/2025 and 406/2025, § 11 ods. 1 did not; the dashed line is the date asked about, the hatched area is the period before the data starts](docs/images/time-web.png)
+
+*The time web in the app: each lane is a provision, the filled bar is the version in force on the date asked
+(dashed line), the diamond marks the amendment that created it, and the hatched area is time the data does not cover.*
+
 `Amendment` carries **two dates**. Between `announced` and `effective_from` the law *is* one thing and *will be* another. Telling those apart is what static RAG cannot do.
 
 ## Step 5: queries (`query.py`)
@@ -122,8 +129,6 @@ python -m temporal_law.query upcoming --today 2026-11-13
 3. **upcoming** returns versions starting after "today" whose amendment is already published.
 
 The date is always a parameter. The same question asked on different days gets different, correct answers.
-
----
 
 ---
 
@@ -144,6 +149,8 @@ The date is always a parameter. The same question asked on different days gets d
 5. **Relevance zones.** The best full-text score decides: below 4.0 the app answers "I don't know" without a
    model call; 4.0 to 6.0 is a grey zone where the model is told the match is weak; 6.0 and above is a clear
    match. The comment next to `RELEVANCE_FLOOR` records who set it, from what, and what must trigger a re-measure.
+
+   ![Best-match score per question: traps (kebab, tomatoes, president) stay below 4.0, real questions above 5.0; the lone-parent question wobbles between 5.0 and 6.0 over 15 runs, so a single floor of 5.0 was replaced by a stop zone, a grey zone and a clear zone](docs/images/threshold.png)
 6. **Answer.** Claude answers only from the retrieved provisions, cites `§ N ods. M, účinné od … (novela …)`,
    and says what changed before or after the date.
 7. **Checker.** Every cited paragraph, amendment and date is checked against the graph; the path of the answer
@@ -172,6 +179,11 @@ Each run is saved as a CSV with the plan, retrieved provisions, answer, score an
 - **answer**: the answer contains what it must (`^Nie` = starts with "Nie")
 - **checker**: no citation, amendment or date outside the graph
 - **noise**: retrieved provisions the answer never cited (strict citation form only)
+
+![The metric that lied: the first noise metric counted provisions mentioned in a refusal as cited, so a trap answer looked like perfect use of its sources](docs/images/noise-metric.png)
+
+*Why "strict citation form only": the first version of the noise metric counted a provision named in a refusal
+("these provisions are about breaks, not baking") as cited.*
 
 Latest results (20 Dec 2026, two full runs, `claude-sonnet-5-5`):
 
